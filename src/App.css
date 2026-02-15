@@ -212,19 +212,19 @@ body {
     flex-direction: column;
     text-align: center;
   }
-  
+
   .search-input {
     width: 250px;
   }
-  
+
   .app-title {
     font-size: 2rem;
   }
-  
+
   .main-content {
     padding: 1rem;
   }
-  
+
   .movie-grid {
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
     gap: 1.5rem;
